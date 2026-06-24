@@ -1,0 +1,14 @@
+[
+  {
+    "voucherNo": "PV001",
+    "party": "Vendor A",
+    "amount": 25000,
+    "date": "2026-06-08"
+  },
+  {
+    "voucherNo": "PV002",
+    "party": "Vendor B",
+    "amount": 30000,
+    "date": "2026-06-12"
+  }
+]

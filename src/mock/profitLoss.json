@@ -1,0 +1,10 @@
+[
+  {
+    "income": "Sales",
+    "amount": 200000
+  },
+  {
+    "income": "Expenses",
+    "amount": 80000
+  }
+]

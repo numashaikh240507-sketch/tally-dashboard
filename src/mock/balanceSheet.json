@@ -1,0 +1,10 @@
+[
+  {
+    "asset": "Cash",
+    "amount": 100000
+  },
+  {
+    "asset": "Inventory",
+    "amount": 50000
+  }
+]

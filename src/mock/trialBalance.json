@@ -1,0 +1,12 @@
+[
+  {
+    "account": "Cash",
+    "debit": 50000,
+    "credit": 0
+  },
+  {
+    "account": "Sales",
+    "debit": 0,
+    "credit": 50000
+  }
+]
